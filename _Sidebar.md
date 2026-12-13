@@ -3,6 +3,8 @@
 - [Home](Home)
 - [Structure and Run](Structure-and-Run)
 
+- [AI & Agent Lessons Learned](AI-Lessons-Learned)
+
 ---
 
 **Links**

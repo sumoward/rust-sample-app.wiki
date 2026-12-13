@@ -9,6 +9,8 @@ Part of Brian Ward's open learning lab at **[sumoward.github.io](https://sumowar
 
 - **[Structure and Run](Structure-and-Run)** — File layout (`Cargo.toml`, `src/main.rs`, `src/lib.rs`, `tests/cli.rs`), CLI usage, counting semantics, and `cargo` CI checks
 
+- **[AI & Agent Lessons Learned](AI-Lessons-Learned)** — Strict Cargo/Clippy/rustfmt gates, Unicode counting edge cases, and small-CLI verification
+
 ## What Was Explored Here
 
 - Building a focused UTF-8 `wc`-style CLI in **Rust edition 2024** with `clap = "4.5"` (`derive` feature)
